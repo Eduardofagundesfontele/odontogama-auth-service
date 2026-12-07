@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.Optional;
 @Repository
 @RequiredArgsConstructor
-public class UserRepositoryImpl implements UserRepository {
+public class UserRepositoryAdapter implements UserRepository {
 
     private final UserPersistenceMapper mapper;
     private final UserJpaRepository repositoryJpa;
