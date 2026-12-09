@@ -2,5 +2,6 @@ package com.odontogama.auth.domain.model;
 
 public enum UserRole {
     PROFESSIONAL,
-    ADMIN
+    ADMIN,
+    RECEPTIONIST
 }

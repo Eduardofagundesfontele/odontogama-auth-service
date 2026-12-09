@@ -38,4 +38,17 @@ public class UserTest {
 
     }
 
+    @Test
+    @DisplayName("should create receptionist without cro")
+    void shouldCreateReceptionistWithoutCro() {
+
+        User user = assertDoesNotThrow(() ->User.create("a@a.com", "pedro", null, "Senha123!", UserRole.RECEPTIONIST));
+
+        assertEquals(UserRole.RECEPTIONIST,user.getRole());
+        assertNull(user.getCro());
+
+    }
+
+
+
 }
